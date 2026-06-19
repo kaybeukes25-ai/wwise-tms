@@ -3,31 +3,31 @@
 
 :root {
   /* Pink primary */
-  --primary: #ec4899;
-  --primary-dark: #db2777;
-  --primary-light: rgba(236, 72, 153, 0.1);
-  --accent: #f472b6;
-  --accent-dark: #ec4899;
+  --primary: #2528eb;
+  --primary-dark: #003080;
+  --primary-light: #3a6fd8(72, 170, 236, 0.1);
+  --accent: #CC0000;
+  --accent-dark: #990000;
 
   /* Surfaces */
-  --bg: #faf5f8;
-  --surface: #ffffff;
-  --surface-hover: #fdf2f8;
-  --sidebar-bg: #18101a;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --bg: #FFFFFF;
+  --surface: #F0F4FF;
+  --surface-hover: #E0E8FF;
+  --sidebar-bg: #002366;
+  --sidebar-border: #003080(255, 255, 255, 0.08);
 
   /* Text */
-  --text-primary: #1a0a14;
-  --text-muted: #6b5a65;
-  --text-on-dark: rgba(255, 255, 255, 0.85);
-  --text-on-dark-muted: rgba(255, 255, 255, 0.45);
+  --text-primary: #CC0000;
+  --text-muted: #0047AB;
+  --text-on-dark: #FFFFFF(255, 255, 255, 0.85);
+  --text-on-dark-muted: #B0C4DE(255, 255, 255, 0.45);
 
   /* Borders & effects */
-  --border: #eadde6;
-  --border-strong: #ec4899;
-  --danger: #dc2626;
-  --success: #059669;
-  --warning: #d97706;
+  --border: #DDEEFF;
+  --border-strong: #0047AB;
+  --danger: #CC0000;
+  --success: #006400;
+  --warning: #0047AB;
 
   /* Sharp corners — cards & buttons */
   --radius: 0;
